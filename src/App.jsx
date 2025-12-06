@@ -8,7 +8,8 @@ function App() {
 
   return (
     <>
-      <div>my first app</div>
+      <div style={{color:"blue"}}>
+        my first app</div>
     </>
   )
 }
