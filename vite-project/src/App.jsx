@@ -3,21 +3,79 @@ import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
 
+import Greeting from "./components/greeting"
 
-export function Header(){
-  return(
-    <div >
-      <p>Logo</p>
-      <ul>
-        <li>Home</li>
-        <li>Contact</li>
-        <li>Login</li>
-      </ul>
-    </div>
-  )
+
+function App(){
+  return( <Greeting/>)
 }
 
-Header()
+export default App
+
+
+
+// let Person = {
+//   name: "Harish",
+//   Role: "Software devoloper"
+// }
+
+// const { name, Role } = Person
+
+// let fruits = [
+//   { id: 1, name: "Mango", weight: "200kg", price: 200 },
+//   { id: 2, name: "Apple", weight: "200kg", price: 200 }
+// ]
+
+
+// function Profile() {
+//   return (
+//     <>
+//      <Listitem/>
+//     </>
+//   )
+// }
+
+// export default Profile
+
+
+// function Listitem() {
+//   return(
+//   <>
+//     {fruits.map((element) => {
+//       <div key={element.id}>
+//         <li>{element.name}</li>
+//         <li>{element.weight}</li>
+//         <li>{element.price}</li>
+//       </div>
+//     })}
+//   </>
+//   )
+
+// }
+
+// export function Unorderedlist() {
+//   return (
+//     <div>
+//       <ul>
+//         <Listitem />
+//       </ul>
+//     </div>
+//   )
+// }
+
+
+// export function Header() {
+//   return (
+//     <div>
+//       <p style={{ color: "Red", fontSize: "100px" }}>Logo</p>
+//       <ol>
+//         <Listitem />
+//       </ol>
+//     </div>
+//   )
+// }
+
+// Header()
 
 // function App() {
 //   const [count, setCount] = useState(0)
